@@ -9,8 +9,8 @@
   --font-head:'Montserrat',Arial,sans-serif; --font-body:'Inter',Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
-body{font-family:var(--font-body);color:var(--ink);background:var(--white);line-height:1.65;font-size:16px;overflow-x:hidden;padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden;overflow-x:clip}
+body{font-family:var(--font-body);color:var(--ink);background:var(--white);line-height:1.65;font-size:16px;overflow-x:clip;padding-bottom:calc(74px + env(safe-area-inset-bottom))}
 img{max-width:100%;display:block;height:auto}
 a{color:inherit;text-decoration:none}
 ul{list-style:none}

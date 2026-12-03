@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-label="Claritize logo">
+  <title>Claritize — Cleaning &amp; Property Maintenance Services</title>
+  <g fill="none" stroke="#B9975B" stroke-width="1.5" stroke-linecap="round">
+    <path d="M48 6 L48 22 M40 14 L56 14 M43 9 L53 19 M53 9 L43 19"/>
+    <circle cx="48" cy="14" r="2.4" fill="#B9975B" stroke="none"/>
+  </g>
+  <text x="48" y="78" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#B9975B">C</text>
+  <text x="96" y="46" font-family="Montserrat, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#1A1A1A">CLARITIZE</text>
+  <text x="97" y="68" font-family="Montserrat, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.6" fill="#B9975B">CLEANING &amp; PROPERTY MAINTENANCE</text>
+</svg>

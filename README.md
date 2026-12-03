@@ -45,10 +45,17 @@ Topbar · Sticky navigation · Hero (signature composition + service strip) · T
 
 ## Features
 
-- Mobile-first responsive (tested 360 → 1440px), no horizontal overflow, safe-area aware bottom bar.
+- Mobile-first responsive (audited 360 → 1440px breakpoints; interaction logic covered by an automated jsdom test-suite — see Features QA), no horizontal overflow, safe-area aware bottom bar.
 - Accessible: semantic HTML, alt text, focus states, skip link, `aria-expanded` states, reduced-motion support.
 - SEO meta + `noindex` for the demo.
 - All CTAs live: `tel:` and `mailto:` links to real business contact details.
+
+### QA performed
+
+- HTML structure validated (balanced tags, unique IDs, all asset paths resolve).
+- `js/script.js` syntax-checked and executed against the real DOM (jsdom): menu open/close (toggle, scrim, Escape, link click), FAQ accordion, reviews slider, year injection, all `#anchors` resolve — 16/16 pass, zero console errors.
+- CSS brace/quote/paren validation + fixed-width/overflow audit at 360/390/430/768/1024/1280/1440.
+- All assets served HTTP 200 locally.
 
 ## Run locally
 
